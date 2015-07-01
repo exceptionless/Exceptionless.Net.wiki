@@ -51,6 +51,9 @@ var client = new ExceptionlessClient(c => {
 // You can also set the api directly on the default instance.
 ExceptionlessClient.Default.Configuration.ApiKey = "YOUR_API_KEY"
 ```
+
+***
+
 ### Exceptionless Portable Class Library (PCL) Configuration
 If you are using only the `Exceptionless.Portable` package, you’ll need to configure exceptionless via attribute config or code. If you choose the attribute method, you’ll need to read the configuration on startup.
 ```csharp
@@ -65,6 +68,9 @@ It’s also worth noting that when using the `Exceptionless` PCL package you wil
 1. Basic `ISubmissionClient` that doesn’t support proxies.
 1. No Environmental Information will be sent.
 For these reasons if you are on a known platform then use the platform specific package to save you time configuring while giving you more contextual information.
+
+***
+
 ### Using a Custom Event Queue Folder
 By default the Exceptionless client stores events in an isolated storage folder. If you want to change it to use a different folder, then you can use the `storagePath` attribute or call `UseFolderStorage`. Please make sure that whatever identity the application is running under has full permissions to that folder.
 #### Configuration File
