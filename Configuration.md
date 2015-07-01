@@ -4,6 +4,15 @@ The following sections will walk you through configuring Exceptionless to fit yo
 
 ## Index
 * [ExceptionlessClient Configuration](#exceptionlessclient-configuration)
+* [Exceptionless Portable Class Library (PCL) Configuration](#exceptionless-portable-class-library-pcl-configuration)
+* [Using a Custom Event Queue Folder](#using-a-custom-event-queue-folder)
+* [WCF Configuration](#wcf-configuration)
+* [Disabling Exceptionless During Testing](#disabling-exceptionless-during-testing)
+* [Custom Config Settings](#custom-config-settings)
+* [Adding Static Extended Data Values with Every Report](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#adding-static-extended-data-values-with-every-report)
+* [Adding Custom Tags with Every Report](#adding-custom-tags-with-every-report)
+* [Enabling Trace Message Collection](#enabling-trace-message-collection)
+* [Self Hosted Options](#self-hosted-options)
 
 ### ExceptionlessClient Configuration
 The examples below will show you the various ways (configuration file, attributes or code) the ExceptionlessClient may be configured. Please note that the package (Ex. `Exceptionless.WebApi`) you are using will contain a detailed read me with the best way to configure the ExceptionlessClient for your specific platform.
