@@ -1,3 +1,3 @@
-# Exceptionless .NET Client Configuration
+## Exceptionless .NET Client Configuration
 
 <http://docs.exceptionless.com/contents/configuration/>
