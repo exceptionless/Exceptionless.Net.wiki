@@ -198,6 +198,9 @@ One config setting built into Exceptionless can be used to include the last X tr
 using Exceptionless.Configuration;
 [assembly: ExceptionlessSetting("TraceLogLimit", "10")]
 ```
+
+***
+
 ### Self Hosted Options
 The Exceptionless client can also be configured to send data to your self hosted instance. This is configured by setting the `serverUrl` setting to point to your Exceptionless instance. Please note that if you do not have SSL configured you must set the `enableSSL` setting to `false`.
 #### Configuration file
