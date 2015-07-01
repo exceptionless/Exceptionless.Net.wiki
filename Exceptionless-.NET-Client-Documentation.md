@@ -1,15 +1,13 @@
-## Welcome to the Exceptionless.Net wiki!
-
 You can find .NET Client details and examples here. For other clients, visit the main [Exceptionless Wiki](https://github.com/exceptionless/Exceptionless/wiki) and go from there.
 
-### General .NET Client Info
+## General .NET Client Info
 * [[Client Configuration|configuration]]
 * [[Sending Events|sending-events]]
 * [[Troubleshooting|troubleshooting]]
 * [[Upgrading|upgrading]]
 * [[Contributing|contributing]]
 
-### .NET Examples & Demos
+## .NET Examples & Demos
 * [[Send Log Messages|send-log-messages]]
 * [[Log Feature Usages|log-feature-usages]]
 * [[Adding Plugins|adding-plugins]]
