@@ -9,7 +9,6 @@ The .NET client supports ASP.NET, [MVC](https://www.nuget.org/packages/Exception
 * [[Sending Events|sending-events]]
 * [[Troubleshooting|troubleshooting]]
 * [[Upgrading|upgrading]]
-* [[Contributing|contributing]]
 
 ## .NET Examples & Demos
 * [[Adding Plugins|adding-plugins]]
