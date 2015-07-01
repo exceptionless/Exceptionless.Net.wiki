@@ -12,8 +12,5 @@ The .NET client supports ASP.NET, [MVC](https://www.nuget.org/packages/Exception
 * [[Contributing|contributing]]
 
 ## .NET Examples & Demos
-* [[Send Log Messages|send-log-messages]]
-* [[Log Feature Usages|log-feature-usages]]
 * [[Adding Plugins|adding-plugins]]
 * [[Real Time Project Settings|project-settings]]
-* [[NancyFX Integration|nancyfx-integration]]
