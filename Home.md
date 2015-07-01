@@ -4,14 +4,14 @@ You can find .NET Client details and examples here. For other clients, visit the
 
 ### General .NET Client Info
 * [[.NET Client Configuration|configuration]]
-* Sending Events
-* Troubleshooting
-* Upgrading
-* Contributing
+* [[Sending Events|sending-events]]
+* [[Troubleshooting|troubleshooting]]
+* [[Upgrading|upgrading]]
+* [[Contributing|contributing]]
 
 ### .NET Examples & Demos
-* Send Log Messages
-* Log Feature Usages
-* Adding Plugins
-* Real Time Project Settings
-* NancyFX Integration
+* [[Send Log Messages|send-log-messages]]
+* [[Log Feature Usages|log-feature-usages]]
+* [[Adding Plugins|adding-plugins]]
+* [[Real Time Project Settings|project-settings]]
+* [[NancyFX Integration|nancyfx-integration]]
