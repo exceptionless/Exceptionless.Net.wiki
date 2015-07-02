@@ -15,6 +15,7 @@ The following sections will walk you through configuring Exceptionless to fit yo
 * [Self Hosted Options](#self-hosted-options)
 
 ***
+***
 
 ### ExceptionlessClient Configuration
 The examples below will show you the various ways (configuration file, attributes or code) the ExceptionlessClient may be configured. Please note that the package (Ex. `Exceptionless.WebApi`) you are using will contain a detailed read me with the best way to configure the ExceptionlessClient for your specific platform.
