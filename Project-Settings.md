@@ -1,4 +1,4 @@
-## Using Exceptionless Project Settings with the .NET Client
+## Exceptionless .NET Client Project Settings
 
 ## Index
 
