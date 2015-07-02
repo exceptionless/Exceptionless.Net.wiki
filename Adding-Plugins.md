@@ -5,9 +5,8 @@ A plugin is a client-side addin that is run **every time** you submit an event.
 ## Index
 
 * [Create a New Plugin](#create-a-new-plugin)
-* []()
-* []()
-* []()
+* [Adding the Plugin to Your App](#adding-the-plugin-to-your-app)
+* [Removing an Existing Plugin](removing-an-existing-plugin)
 
 ***
 ***
