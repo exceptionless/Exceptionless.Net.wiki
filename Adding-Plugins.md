@@ -4,10 +4,10 @@ A plugin is a client-side addin that is run **every time** you submit an event.
 
 ## Index
 
-* 
-* 
-* 
-* 
+* [Create a New Plugin](#create-a-new-plugin)
+* []()
+* []()
+* []()
 
 ***
 ***
@@ -24,9 +24,9 @@ Every plugin is passed an [EventPluginContext](https://github.com/exceptionless/
 * Log
 * Resolver
 
-## Plugin Example
+### Plugin Example
 
-### Add System Uptime to Feature Usages
+#### Add System Uptime to Feature Usages
 ```csharp
 using System;
 using System.Diagnostics;
