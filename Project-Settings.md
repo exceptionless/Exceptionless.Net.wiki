@@ -1,21 +1,19 @@
-## Exceptionless .NET Client Project Settings
+## Exceptionless .NET Client Configuration Values
 
 ## Index
 
-* [Client Configuration Values](#client-configuration-values)
- * [Usage Example](#usage-example)
- * [.NET Helpers](#net-helpers)
- * [Subscribing to Setting Changes](#subscribing-to-setting-changes)
+* [About](#about)
+* [Usage Example](#usage-example)
+* [.NET Helpers](#net-helpers)
+* [Subscribing to Setting Changes](#subscribing-to-setting-changes)
 
 ***
 ***
 
-## Client Configuration Values
-
-### About
+## About
 [Read about Client Configuration Values on the UI Documentation Page](https://github.com/exceptionless/Exceptionless.UI/wiki/Project-Settings#client-configuration-values)
 
-### Usage Example
+## Usage Example
 
 The below example demonstrates **how we would turn on or off log event submissions at runtime** without redeploying the app or changing server config settings.
 
