@@ -127,6 +127,8 @@ private void OnSubmittingEvent(object sender, EventSubmittingEventArgs e) {
 }
 ```
 
+***
+
 ### Using NLog or Log4net Targets
 Using major logging frameworks like NLog or Log4net gives you more granular control over what's logged.
 
