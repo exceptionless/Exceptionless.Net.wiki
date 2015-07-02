@@ -6,8 +6,9 @@ You may also want to send us **log messages**, **feature usages** or other kinds
 
 ## Index
 * [Log Messages, Feature Usages, 404, and Custom Event Types](#log-messages-feature-usages-404-and-custom-event-types)
-* [Log Messages](#log-messages)
-* [Feature Usages](#feature-usages)
+* [Manually Sending Errors](#manually-sending-error)
+* [Sending Additional Information](#sending-additional-information)
+* [Modifying Unhandled Exception Reports](#modifying-unhandled-exception-reports)
 
 ***
 ***
@@ -39,7 +40,7 @@ ExceptionlessClient.Default.SubmitEvent(new Event { Message = "Low Fuel", Type =
 
 ***
 
-### Manually Sending Error
+### Manually Sending Errors
 In addition to automatically sending all unhandled exceptions, you may want to manually send exceptions to the service. You can do so by importing the Exceptionless namespace and using code like this:
 ```csharp
 try {
