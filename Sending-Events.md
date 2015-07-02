@@ -10,7 +10,7 @@ Once [[configured|configuration]], Exceptionless will automatically send any unh
 You may also want to send us **log messages**, **feature usages** or other kinds of events. You can do this very easily with our fluent api. Find examples, below.
 
 ## Index
-* [Log Messages, Feature Usages, 404, and Custom Event Types](#Log-Messages-Feature-Usages-404-and-Custom-Event-Types)
+* [Log Messages, Feature Usages, 404, and Custom Event Types](#log-messages-feature-usages-404-and-custom-event-types)
 * [Log Messages](#log-messages)
 * [Feature Usages](#feature-usages)
 
