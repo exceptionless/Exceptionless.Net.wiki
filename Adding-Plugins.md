@@ -12,7 +12,7 @@ A plugin is a client-side addin that is run **every time** you submit an event.
 ***
 ***
 
-### Create a New Plugin
+## Create a New Plugin
 
 Specify a `System.Action<EventPluginContext>` or create a class that derives from [IEventPlugin](https://github.com/exceptionless/Exceptionless.Net/blob/master/Source/Shared/Plugins/IEventPlugin.cs) to create a plugin.
 
@@ -62,7 +62,7 @@ The plugin priority determines the order the plugin runs (lowest to highest, the
 
 ***
 
-### Adding the Plugin to Your App
+## Adding the Plugin to Your App
 
 Start by calling one of the `Exceptionless.ExceptionlessClient.Default.Configuration.AddPlugin()` overloads. This will typically be the following:
 
@@ -99,7 +99,7 @@ ExceptionlessClient.Default.Configuration.AddPlugin("system-uptime", 100, contex
 
 ***
 
-### Removing an Existing Plugin
+## Removing an Existing Plugin
 
 Call one of the `Exceptionless.ExceptionlessClient.Default.Configuration.RemovePlugin` overloads to remove a plugin.
 
