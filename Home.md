@@ -12,4 +12,4 @@ The .NET client supports ASP.NET, [MVC](https://www.nuget.org/packages/Exception
 
 ## .NET Examples & Demos
 * [[Adding Plugins|adding-plugins]]
-* [[Real Time Project Settings|project-settings]]
+* [[Client Configuration Settings/Values|client-configuration-values]]
