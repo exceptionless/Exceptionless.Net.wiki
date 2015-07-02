@@ -6,7 +6,7 @@ You may also want to send us **log messages**, **feature usages** or other kinds
 
 ## Index
 * [Log Messages, Feature Usages, 404, and Custom Event Types](#log-messages-feature-usages-404-and-custom-event-types)
-* [Manually Sending Errors](#manually-sending-error)
+* [Manually Sending Errors](#manually-sending-errors)
 * [Sending Additional Information](#sending-additional-information)
 * [Modifying Unhandled Exception Reports](#modifying-unhandled-exception-reports)
 
