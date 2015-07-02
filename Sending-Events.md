@@ -1,8 +1,3 @@
-<http://docs.exceptionless.com/contents/sendingevents/>
-
-<http://exceptionless.com/sending-log-messages-to-exceptionless/>
-
-<http://exceptionless.com/logging-feature-usages-with-exceptionless/>
 ## Sending Events with the .NET Exceptionless Client
 
 Once [[configured|configuration]], Exceptionless will automatically send any unhandled exceptions that happen in your application. The sections below will show you how to send us different event types as well as customize the data that is sent in.
@@ -41,6 +36,9 @@ ExceptionlessClient.Default.CreateNotFound("/somepage").AddTags("Exceptionless")
 // Submit a custom event type
 ExceptionlessClient.Default.SubmitEvent(new Event { Message = "Low Fuel", Type = "racecar", Source = "Fuel System" });
 ```
+
+***
+
 ### Manually Sending Error
 In addition to automatically sending all unhandled exceptions, you may want to manually send exceptions to the service. You can do so by importing the Exceptionless namespace and using code like this:
 ```csharp
@@ -50,6 +48,9 @@ try {
     ex.ToExceptionless().Submit();
 }
 ```
+
+***
+
 ### Sending Additional Information
 You can easily include additional information in your error reports using our fluent event builder API.
 ```csharp
@@ -78,6 +79,9 @@ try {
         .Submit();
 }
 ```
+
+***
+
 ### Modifying Unhandled Exception Reports
 You can get notified, add additional information or ignore unhandled exceptions by wiring up to the `SubmittingEvent` event.
 ```csharp
