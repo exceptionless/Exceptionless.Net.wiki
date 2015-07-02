@@ -4,11 +4,20 @@
 
 <http://exceptionless.com/logging-feature-usages-with-exceptionless/>
 ## Sending Events with the .NET Exceptionless Client
-* [Events](#events)
+
+Once [[configured|configuration]], Exceptionless will automatically send any unhandled exceptions that happen in your application. The sections below will show you how to send us different event types as well as customize the data that is sent in.
+
+You may also want to send us **log messages**, **feature usages** or other kinds of events. You can do this very easily with our fluent api. Find examples, below.
+
+## Index
+* [Log Messages, Feature Usages, 404, and Custom Event Types](#Log-Messages-Feature-Usages-404-and-Custom-Event-Types)
 * [Log Messages](#log-messages)
 * [Feature Usages](#feature-usages)
 
-### Events
+***
+***
+
+### Log Messages, Feature Usages, 404, and Custom Event Types
 
 ### Log Messages
 
