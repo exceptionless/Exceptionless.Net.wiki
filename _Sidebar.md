@@ -5,6 +5,7 @@
  * [[Sending Events|sending-events]]
  * [[Troubleshooting|troubleshooting]]
  * [[Upgrading|upgrading]]
+ * [Requirements](Requirements)
 
 * Examples & Demos
  * [[Adding Plugins|adding-plugins]]
