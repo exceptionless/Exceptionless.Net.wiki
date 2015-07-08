@@ -1,0 +1,1 @@
+## Exceptionless .NET Client Requirements
