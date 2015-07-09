@@ -1,5 +1,3 @@
-## Exceptionless .NET Client Requirements
-
 <a title="Exceptionless.Portable NuGet Package" href="https://www.nuget.org/packages/Exceptionless.Portable/" target="_blank">Exceptionless.Portable</a>
 Exceptionless client for portable (PCL) applications. This is the base library all the other implementations build on top of. It contains all the basic functionality that powers the Exceptionless clients! This library can be used on many different platforms. It’s worth noting that this is a very basic client and as such you won’t get all the bells and whistles as described <a title="Exeptionless Configuration Documentation" href="http://docs.exceptionless.com/contents/configuration/" target="_blank">here</a> in the PCL configuration section. For those bells and whistles, see the Exceptionless package, below.<br>
 Frameworks: .NET 4, .NET 4.5, SIlverlight 5, Windows 8, Windows Phone 8.1, Windows Phone Silverlight 8 
