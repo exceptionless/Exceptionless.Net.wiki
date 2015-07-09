@@ -13,3 +13,4 @@
 
 * Other Documentation
  * [Primary Docs](https://github.com/exceptionless/Exceptionless/wiki)
+ * [JavaScript Client Docs](https://github.com/exceptionless/Exceptionless.JavaScript/wiki)
