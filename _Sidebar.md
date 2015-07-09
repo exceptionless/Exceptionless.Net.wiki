@@ -13,4 +13,3 @@
 
 * Other Documentation
  * [Primary Docs](https://github.com/exceptionless/Exceptionless/wiki)
- * [UI Docs](https://github.com/exceptionless/Exceptionless.UI/wiki)
