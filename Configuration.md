@@ -5,8 +5,8 @@ The following sections will walk you through configuring Exceptionless to fit yo
 ## Index
 * [ExceptionlessClient Configuration](#exceptionlessclient-configuration)
 * [Exceptionless Portable Class Library (PCL) Configuration](#exceptionless-portable-class-library-pcl-configuration)
-* [Using a Custom Event Queue Folder](#using-a-custom-event-queue-folder)
 * [WCF Configuration](#wcf-configuration)
+* [Offline Storage](#offline-storage)
 * [Disabling Exceptionless During Testing](#disabling-exceptionless-during-testing)
 * [Custom Config Settings](#custom-config-settings)
 * [Adding Static Extended Data Values with Every Report](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#adding-static-extended-data-values-with-every-report)
@@ -86,25 +86,6 @@ For these reasons if you are on a known platform then use the platform specific 
 
 ***
 
-### Using a Custom Event Queue Folder
-By default the Exceptionless client stores events in an isolated storage folder. If you want to change it to use a different folder, then you can use the `storagePath` attribute or call `UseFolderStorage`. Please make sure that whatever identity the application is running under has full permissions to that folder.
-#### Configuration File
-```csharp
-<exceptionless apiKey="YOUR_API_KEY" storagePath="C:\ExceptionlessEvents" />
-```
-#### Code
-```csharp
-using Exceptionless;
-ExceptionlessClient.Default.Configuration.UseFolderStorage("C:\\ExceptionlessEvents");
-```
-You can also use in memory storage, this is recommended for high throughput logging scenarios. The client will store events in memory instead of serializing the events to disk, but at the expense that any unsubmitted events will be lost on application exit.
-```csharp
-using Exceptionless;
-ExceptionlessClient.Default.Configuration.UseInMemoryStorage();
-```
-
-***
-
 ### WCF Configuration
 You can also configure exceptionless to capture all WCF exceptions following the steps below.
 
@@ -119,7 +100,10 @@ using Exceptionless.Web;
 ***
 
 ### Offline storage
-Events can also be persisted to disk for offline scenarios or to ensure no events are lost between application restarts. Please note that this adds a bit of overhead as events need to be serialized to disk on submission.
+
+Events can also be persisted to disk for offline scenarios or to ensure no events are lost between application restarts. When selecting a folder path, make sure that the identity the application is running under has full permissions to that folder. 
+
+Please note that this adds a bit of overhead as events need to be serialized to disk on submission and is not recommended for high throughput logging scenarios.
 
 #### Configuration File
 ```xml
