@@ -118,10 +118,27 @@ using Exceptionless.Web;
 
 ***
 
+### Offline storage
+Events can also be persisted to disk for offline scenarios or to ensure no events are lost between application restarts. Please note that this adds a bit of overhead as events need to be serialized to disk on submission.
+
+#### Configuration File
+```xml
+<!-- Use Folder Storage -->
+<exceptionless apiKey="YOUR_API_KEY" storagePath="PATH OR FOLDER NAME" />
+```
+#### Code
+```csharp
+// Use folder storage
+ExceptionlessClient.Default.Configuration.UseFolderStorage("PATH OR FOLDER NAME");
+// Use isolated storage
+ExceptionlessClient.Default.Configuration.UseIsolatedStorage();
+```
+***
+
 ### Disabling Exceptionless During Testing
 You can disable Exceptionless from reporting events during testing using the `Enabled` setting.
 #### Configuration File
-```csharp
+```xml
 <exceptionless apiKey="YOUR_API_KEY" enabled="false" />
 ```
 #### Attribute
