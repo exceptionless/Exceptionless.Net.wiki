@@ -67,6 +67,9 @@ var client = new ExceptionlessClient(c => {
 ExceptionlessClient.Default.Configuration.ApiKey = "YOUR_API_KEY"
 ```
 
+#### Environment Variable / Application Settings
+You can also add a Environment Variable or Application setting with the key name `Exceptionless:ApiKey` and your `YOUR_API_KEY` as the value.
+
 ***
 
 ### Exceptionless Portable Class Library (PCL) Configuration
