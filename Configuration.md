@@ -29,8 +29,8 @@ Exceptionless can be configured using a config section in your web.config or app
   <configSections>
     <section name="exceptionless" type="Exceptionless.ExceptionlessSection, Exceptionless.Extras" />
   </configSections>
-  <!-- attribute names are cases sensitive, must specify a path that you have write access to -->
-  <exceptionless apiKey="API_KEY_HERE" enableLogging="true" logPath="C:\log.txt" />
+  <!-- attribute names are cases sensitive -->
+  <exceptionless apiKey="API_KEY_HERE" />
   ...
   <system.webServer>
     <validation validateIntegratedModeConfiguration="false" />
@@ -224,10 +224,10 @@ using Exceptionless.Configuration;
 The Exceptionless client can also be configured to send data to your self hosted instance. This is configured by setting the `serverUrl` setting to point to your Exceptionless instance. Please note that if you do not have SSL configured you must set the `enableSSL` setting to `false`.
 #### Configuration file
 ```csharp
-<exceptionless apiKey="YOUR_API_KEY" serverUrl="http://localhost" enableSSL="false" />
+<exceptionless apiKey="YOUR_API_KEY" serverUrl="http://localhost" />
 ```
 #### Attribute
 ```csharp
 using Exceptionless.Configuration;
-[assembly: Exceptionless("YOUR_API_KEY", ServerUrl = "http://localhost", EnableSSL = false)]
+[assembly: Exceptionless("YOUR_API_KEY", ServerUrl = "http://localhost")]
 ```
