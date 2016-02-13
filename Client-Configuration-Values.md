@@ -1,4 +1,4 @@
-## Exceptionless .NET Client Configuration Values
+# Exceptionless .NET Client Configuration Values
 
 ## Index
 
@@ -7,8 +7,7 @@
 * [.NET Helpers](#net-helpers)
 * [Subscribing to Setting Changes](#subscribing-to-setting-changes)
 
-***
-***
+--
 
 ## About
 [Read about Client Configuration Values on the UI Documentation Page](https://github.com/exceptionless/Exceptionless.UI/wiki/Project-Settings#client-configuration-values)
