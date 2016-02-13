@@ -1,4 +1,4 @@
-# Exceptionless .NET Client Configuration Values
+## Exceptionless .NET Client Configuration Values
 
 ## Index
 
