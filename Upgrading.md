@@ -1,5 +1,3 @@
-## Upgrading the .NET Exceptionless Client
-
 Please read this guide when upgrading from any version of Exceptionless. Upgrading is meant to be an easy process. **Most users will just have to upgrade the NuGet package.**
 
 If you run into any issues after upgrading the NuGet packages please take a look at the sections below.
