@@ -1,5 +1,3 @@
-## Exceptionless .NET Client Configuration Values
-
 ## Index
 
 * [About](#about)
