@@ -12,9 +12,6 @@ If you run into any issues after upgrading the NuGet packages please take a look
 * [Upgrading from 2.x](#upgrading-from-exceptionless-2x)
 * [Upgrading from 1.x](#upgrading-from-exceptionless-1x)
 
-***
-***
-
 ## Upgrading from Exceptionless 2.x
 
 Please read this guide when upgrading from Exceptionless 2.x. The Exceptionless latest client has a few breaking changes from 2.x client that users should be aware of when upgrading. Please follow the guide below **after upgrading your NuGet packages from version 2.x to the latest version**.
