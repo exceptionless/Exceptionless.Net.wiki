@@ -1,11 +1,7 @@
-## Troubleshooting the Exceptionless .NET Client
-
 If your events aren’t being sent to the server there are a few things that you can try to diagnose the issue.
 
 ## Update Your Client
 Please make sure that you are using the [[latest version of the client|upgrading]].
-
-***
 
 ## Ensure the Queue has Time to Process
 If you are using Exceptionless in a scenario where an event is submitted and the process is immediately terminated, then you will need to make sure that the queue is processed before the application ends. Please note that this will happen automatically if you are not using the `Exceptionless.Portable` package.
@@ -16,12 +12,8 @@ ExceptionlessClient.Default.ProcessQueue();
 ```
 This will cause the event queue to be processed synchronously and the events to be reported. If this doesn’t solve the issue then please enable client logging and send us the log file.
 
-***
-
 ## How to Locate the Default Isolated Storage Queue Folder
 By default, Exceptionless stores errors in an isolated storage folder. You can find this folder using the 1st 8 characters of your API key. So if your API key is `a7aa250fce7e4e36a22a7031cf2337c8`, then you would search in the `C:\ProgramData\IsolatedStorage` folder for a folder named `a7aa250f`.
-
-***
 
 ## Firewall / Proxy
 If you are behind a proxy or firewall, please ensure that you can connect to <https://collector.exceptionless.io>.
@@ -37,8 +29,6 @@ Your proxy settings should be picked up automatically by the Exceptionless clien
 </system.net>
 ```
 
-***
-
 ## Enable Client Logging
 The Exceptionless client can be configured to write diagnostic messages to a log file to help diagnose any issues with the client. You can enable logging via configuration using one of the following methods:
 
@@ -53,8 +43,6 @@ _Make sure you have write access to the file you specify for the log path._
 using Exceptionless;
 ExceptionlessClient.Default.Configuration.UseFileLogger("C:\\exceptionless.log");
 ```
-
-***
 
 ## Debugging Source Code
 You can also debug the Exceptionless NuGet packages by configuring the Visual Studio source server integration. Please follow the [Symbol Source documentation](http://tripleemcoder.com/2015/10/04/moving-to-the-new-symbolsource-engine/) on configuring Visual Studio.
