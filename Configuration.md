@@ -221,7 +221,7 @@ using Exceptionless.Configuration;
 ***
 
 ### Self Hosted Options
-The Exceptionless client can also be configured to send data to your self hosted instance. This is configured by setting the `serverUrl` setting to point to your Exceptionless instance. Please note that if you do not have SSL configured you must set the `enableSSL` setting to `false`.
+The Exceptionless client can also be configured to send data to your self hosted instance. This is configured by setting the `serverUrl` setting to point to your Exceptionless instance. 
 #### Configuration file
 ```csharp
 <exceptionless apiKey="YOUR_API_KEY" serverUrl="http://localhost" />
