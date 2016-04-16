@@ -11,6 +11,7 @@
  * [[Adding Plugins|adding-plugins]]
  * [[Client Configuration Settings/Values|client-configuration-values]]
  * [[Reference Ids|https://github.com/exceptionless/Exceptionless/wiki/Reference-Ids]]
+ * [[User Sessions|https://github.com/exceptionless/Exceptionless/wiki/User-Sessions]]
 
 * Other Documentation
  * [Primary Docs](https://github.com/exceptionless/Exceptionless/wiki)
