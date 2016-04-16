@@ -16,3 +16,4 @@ The .NET client supports ASP.NET, [MVC](https://www.nuget.org/packages/Exception
 * [[Client Configuration Settings/Values|client-configuration-values]]
 * [[Reference Ids|https://github.com/exceptionless/Exceptionless/wiki/Reference-Ids]]
 * [[User Sessions|https://github.com/exceptionless/Exceptionless/wiki/User-Sessions]]
+* [[Custom Event Stacks|https://github.com/exceptionless/Exceptionless/wiki/Custom-Event-Stacks]]
