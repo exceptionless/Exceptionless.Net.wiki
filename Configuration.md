@@ -73,8 +73,7 @@ You can also add a Environment Variable or Application setting with the key name
 ***
 
 ### Exceptionless Portable Class Library (PCL) Configuration
-If you are using only the `Exceptionless.Portable` package, you’ll need to configure exceptionless via attribute config or code. If you choose the attribute method, you’ll need to read the configuration on startup. **Please note that you [must specify the api key in code for UWP applications](http://stackoverflow.com/questions/33655445/getcustomattributes-method-system-reflection-module-returns-nothing-if-applica/33678200).**
-
+If you are using only the `Exceptionless.Portable` package, you’ll need to configure exceptionless via attribute config or code. If you choose the attribute method, you’ll need to read the configuration on startup.
 ```csharp
 using Exceptionless;
 ExceptionlessClient.Default.Configuration.ReadFromAttributes(typeof(MyClass).Assembly)
