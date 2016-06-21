@@ -95,12 +95,12 @@ ExceptionlessClient.Default.Configuration.ReadFromAttributes(typeof(Program).Ass
 
 1. `queuePath` has been renamed to `storagePath`
 1. `extendedData` has been renamed to `data`.
-1. The `exceptionless` configuration section has been moved into the `Exceptionless.Extras` assembly. _NOTE: Xml configuration is not available if you are only using the PCL client._
+1. The `exceptionless` configuration section has been moved into the `Exceptionless` assembly. _NOTE: Xml configuration is not available if you are only using the PCL client._
 
 #### Overview
 ```csharp
 <configSections>
-  <section name="exceptionless" type="Exceptionless.ExceptionlessSection, Exceptionless.Extras"/>
+  <section name="exceptionless" type="Exceptionless.ExceptionlessSection, Exceptionless"/>
 </configSections>
 
 <exceptionless apiKey="YOUR_API_KEY_HERE" storagePath="|DataDirectory|\Queue">
