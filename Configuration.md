@@ -27,7 +27,7 @@ Exceptionless can be configured using a config section in your web.config or app
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <configSections>
-    <section name="exceptionless" type="Exceptionless.ExceptionlessSection, Exceptionless.Extras" />
+    <section name="exceptionless" type="Exceptionless.ExceptionlessSection, Exceptionless" />
   </configSections>
   <!-- attribute names are cases sensitive -->
   <exceptionless apiKey="API_KEY_HERE" />
@@ -73,7 +73,7 @@ You can also add a Environment Variable or Application setting with the key name
 ***
 
 ### Exceptionless Portable Class Library (PCL) Configuration
-If you are using only the `Exceptionless.Portable` package, you’ll need to configure exceptionless via attribute config or code. If you choose the attribute method, you’ll need to read the configuration on startup.
+If you are using only the `Exceptionless` package and the PCL profile, you’ll need to configure exceptionless via attribute config or code. If you choose the attribute method, you’ll need to read the configuration on startup.
 ```csharp
 using Exceptionless;
 ExceptionlessClient.Default.Configuration.ReadFromAttributes(typeof(MyClass).Assembly)
