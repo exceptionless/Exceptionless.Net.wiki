@@ -9,8 +9,17 @@ If you run into any issues after upgrading the NuGet packages please take a look
 
 ## Index
 
+* [Upgrading from 3.x](#upgrading-from-exceptionless-3x)
 * [Upgrading from 2.x](#upgrading-from-exceptionless-2x)
 * [Upgrading from 1.x](#upgrading-from-exceptionless-1x)
+
+## Upgrading from Exceptionless 3.x
+
+Please read this guide when upgrading from Exceptionless 3.x. The Exceptionless latest client has a few breaking changes from 3.x client that users should be aware of when upgrading. Please follow the guide below **after upgrading your NuGet packages from version 3.x to the latest version**.
+
+* The `Exceptionless.Portable` package and `Exceptionless.Extras` assembly was merged into the `Exceptionless` package.
+  * The `ExceptionlessClient.Default.Register()` method has been removed as the functionality was merged into `ExceptionlessClient.Default.Startup()` method.
+  * As a result the ConfigurationSection type was moved into the exceptionless assembly `Exceptionless`. The NuGet package will automatically handle updating app.config and web.config configuration sections with the new assembly full name.
 
 ## Upgrading from Exceptionless 2.x
 
