@@ -3,8 +3,8 @@ Please read this guide when upgrading from any version of Exceptionless. Upgradi
 If you run into any issues after upgrading the NuGet packages please take a look at the sections below.
 
 1. Ensure you have the latest version of the [NuGet Package manager installed](https://dist.nuget.org/index.html). 
-  * If you are using Visual Studio 2012/2013 version 2.12+ is required.
-  * If you are using Visual Studio 2015 than version 3.5+ is required. 
+  * If you are using Visual Studio 2012/2013 version **2.12+ is required**.
+  * If you are using Visual Studio 2015 than version **3.5+ is required**. 
 2. Open the NuGet Package Manager dialog.
 3. Click on the `Updates` tab.
 4. Select the Exceptionless platform specific NuGet package (Ex. `Exceptionless.Web`) and click the `Update` button.
