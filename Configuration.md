@@ -5,6 +5,7 @@ The following sections will walk you through configuring Exceptionless to fit yo
 ## Index
 * [ExceptionlessClient Configuration](#exceptionlessclient-configuration)
 * [Exceptionless Portable Class Library (PCL) Configuration](#exceptionless-portable-class-library-pcl-configuration)
+* [Versioning](#versioning)
 * [WCF Configuration](#wcf-configuration)
 * [Offline Storage](#offline-storage)
 * [Disabling Exceptionless During Testing](#disabling-exceptionless-during-testing)
@@ -86,6 +87,16 @@ It’s also worth noting that when using the `Exceptionless` PCL package you wil
 1. Basic `ISubmissionClient` that doesn’t support proxies.
 1. No Environmental Information will be sent.
 For these reasons if you are on a known platform then use the platform specific package to save you time configuring while giving you more contextual information.
+
+***
+
+### Versioning
+By default an application version will be attempted to be resolved from assembly attributes. However, it's a good practice to specify an application version if possible using the code below.
+
+```csharp
+using Exceptionless;
+ExceptionlessClient.Default.Configuration.SetVersion("1.2.3");
+```
 
 ***
 
