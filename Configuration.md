@@ -91,7 +91,7 @@ For these reasons if you are on a known platform then use the platform specific 
 ***
 
 ### Versioning
-By default an application version will be attempted to be resolved from assembly attributes. However, it's a good practice to specify an application version if possible using the code below.
+By specifying an application version you can [enable additional functionality](https://github.com/exceptionless/Exceptionless/wiki/Versioning). By default, an application version will try to be resolved from assembly attributes.  However, it's a good practice to specify an application version if possible using the code below.
 
 ```csharp
 using Exceptionless;
