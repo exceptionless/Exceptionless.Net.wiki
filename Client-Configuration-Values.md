@@ -53,6 +53,9 @@ We have a few helpers to convert string configuration values to different system
 ***
 
 ## Updating Client Configuration settings
+
+![Exceptionless Client Configuration Settings](https://exceptionless.com/assets/client-configuration.png)
+
 All project settings are synced to the client in almost real time. When an event is submitted to Exceptionless we send down a response header with the current configuration version. If a newer version is available we will immediately retrieve and apply the latest configuration. 
 
 By default the client will check after `5 seconds` on client startup (*if no events are submitted on startup*) and then every `2 minutes` after the last event submission for updated configuration settings. 
