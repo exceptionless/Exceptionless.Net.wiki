@@ -34,7 +34,6 @@ Exceptionless can be configured using a config section in your web.config or app
   <exceptionless apiKey="API_KEY_HERE" />
   ...
   <system.webServer>
-    <validation validateIntegratedModeConfiguration="false" />
     <modules>
       <remove name="ExceptionlessModule" />
       <add name="ExceptionlessModule" type="Exceptionless.Mvc.ExceptionlessModule, Exceptionless.Mvc" />
