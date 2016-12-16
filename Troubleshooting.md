@@ -16,18 +16,24 @@ This will cause the event queue to be processed synchronously and the events to 
 By default, Exceptionless stores errors in an isolated storage folder. You can find this folder using the 1st 8 characters of your API key. So if your API key is `a7aa250fce7e4e36a22a7031cf2337c8`, then you would search in the `C:\ProgramData\IsolatedStorage` folder for a folder named `a7aa250f`.
 
 ## Firewall / Proxy
-If you are behind a proxy or firewall, please ensure that you can connect to <https://collector.exceptionless.io>.
+If you are behind a proxy or firewall, please ensure that you can connect to <https://collector.exceptionless.io> and <https://heartbeat.exceptionless.io>.
 
 Your proxy settings should be picked up automatically by the Exceptionless client, but you can also try manually configuring the settings by adding a section to your app/web.config file.
 
 **NOTE: Some clients may not support proxies. Proxies are not supported in Portable Class Libraries (PCL). If you are only using the `Exceptionless` portable class library package, then proxies will not work.**
-```csharp
+```xml
 <system.net>
     <defaultProxy useDefaultCredentials="true">
       <proxy proxyaddress="proxyAddress" usesystemdefault="true"/>
     </defaultProxy>
+     <!-- Specifying a bypass list may also be required. -->
+    <bypasslist> 
+      <add address="[a-z]+\.exceptionless\.io$" /> 
+    </bypasslist> 
 </system.net>
 ```
+
+You also have the option of specifying the proxy in code by setting the `ExceptionlessClient.Configuration.Proxy` property.
 
 ## Enable Client Logging
 The Exceptionless client can be configured to write diagnostic messages to a log file to help diagnose any issues with the client. You can enable logging via configuration using one of the following methods:
