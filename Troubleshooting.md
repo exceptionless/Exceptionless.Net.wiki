@@ -4,7 +4,7 @@ If your events aren’t being sent to the server there are a few things that you
 Please make sure that you are using the [[latest version of the client|upgrading]].
 
 ## Ensure the Queue has Time to Process
-If you are using Exceptionless in a scenario where an event is submitted and the process is immediately terminated, then you will need to make sure that the queue is processed before the application ends. Please note that this will happen automatically if you are not using the `Exceptionless.Portable` package.
+If you are using Exceptionless in a scenario where an event is submitted and the process is immediately terminated, then you will need to make sure that the queue is processed before the application ends. Please note that this will happen automatically if your runtime supports it _(portable profiles do not currently support this)_.
 
 Events are queued to disk and sent in the background, if the application isn’t running then the events cannot be sent. You can manually force the queue to be processed by calling the following line of code before before the process ends:
 ```csharp
