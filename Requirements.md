@@ -16,7 +16,11 @@ Frameworks: .NET 4.0, .NET 4.5
 
 <a title="Exceptionless.Web NuGet Package" href="https://www.nuget.org/packages/Exceptionless.Web/" target="_blank">Exceptionless.Web<br>
 </a>Exceptionless client for ASP.NET WebForms applications.<br>
-Frameworks: .NET 4.0, .NET 4.5 
+Frameworks: .NET 4.0, .NET 4.5
+
+<a title="Exceptionless.AspNetCore NuGet Package" href="https://www.nuget.org/packages/Exceptionless.AspNetCore/" target="_blank">Exceptionless.AspNetCore<br>
+</a>Exceptionless client for ASP.NET Core applications.<br>
+Frameworks: .NET 4.5.1, .NET Standard 1.5
 
 <a title="Exceptionless.Nancy NuGet Package" href="https://www.nuget.org/packages/Exceptionless.Nancy/" target="_blank">Exceptionless.Nancy</a><br>
 Exceptionless client for <a title="NancyFX" href="http://nancyfx.org/" target="_blank">Nancy</a> applications.<br>
