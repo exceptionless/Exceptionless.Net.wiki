@@ -10,7 +10,7 @@ Frameworks: .NET 4.0, .NET 4.5
 Exceptionless client for ASP.NET MVC 3+ applications.<br>
 Frameworks: .NET 4.0, .NET 4.5 
 
-<a title="Exceptionless.WebApi NuGet Package" href="https://www.nuget.org/packages/Exceptionless.WebApi/" target="_blank">Exceptionless.WebApi<</a><br>
+<a title="Exceptionless.WebApi NuGet Package" href="https://www.nuget.org/packages/Exceptionless.WebApi/" target="_blank">Exceptionless.WebApi</a><br>
 Exceptionless client for ASP.NET Web API applications.<br>
 Frameworks: .NET 4.0, .NET 4.5 
 
