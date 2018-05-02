@@ -5,6 +5,7 @@ The following sections will walk you through configuring Exceptionless to fit yo
 ## Index
 * [ExceptionlessClient Configuration](#exceptionlessclient-configuration)
 * [Exceptionless Portable Class Library (PCL) Configuration](#exceptionless-portable-class-library-pcl-configuration)
+* [General Data Protection Regulation](#general-data-protection-regulation)
 * [Versioning](#versioning)
 * [WCF Configuration](#wcf-configuration)
 * [Offline Storage](#offline-storage)
@@ -88,6 +89,9 @@ It’s also worth noting that when using the `Exceptionless` PCL package you wil
 For these reasons if you are on a known platform then use the platform specific package to save you time configuring while giving you more contextual information.
 
 ***
+
+### General Data Protection Regulation
+Coming soon.
 
 ### Versioning
 By specifying an application version you can [enable additional functionality](https://github.com/exceptionless/Exceptionless/wiki/Versioning). By default, an application version will try to be resolved from assembly attributes.  However, it's a good practice to specify an application version if possible using the code below.
