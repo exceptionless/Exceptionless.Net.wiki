@@ -1,15 +1,14 @@
-## Sending Events with the .NET Exceptionless Client
+## 使用.NET Exceptionless Client套件發送事件
 
-Once [[configured|configuration]], Exceptionless will automatically send any unhandled exceptions that happen in your application. The sections below will show you how to send us different event types as well as customize the data that is sent in.
+一旦[[設置好之後|configuration]], Exceptionless會自動發送應用程式中未處理的例外事件。接下來的章節將會告訴你如何自訂發送事件的資料。
 
-You may also want to send us **log messages**, **feature usages** or other kinds of events. You can do this very easily with our fluent api. Find examples, below.
-
-## Index
-* [Log Messages, Feature Usages, 404, and Custom Event Types](#log-messages-feature-usages-404-and-custom-event-types)
-* [Manually Sending Errors](#manually-sending-errors)
-* [Sending Additional Information](#sending-additional-information)
-* [Modifying Unhandled Exception Reports](#modifying-unhandled-exception-reports)
-* [Using NLog or Log4net Targets](#using-nlog-or-log4net-targets)
+你可能還會想要發送**日誌訊息**, **功能使用**或其他種事件，使用Fluent Api你可以輕而易舉達成這些目的，請參考以下範例。
+## 首頁
+* [日誌訊息、功能使用、404及其他自訂事件類型](#log-messages-feature-usages-404-and-custom-event-types)
+* [手動發送錯誤訊息](#manually-sending-errors)
+* [發送額外資訊](#sending-additional-information)
+* [修改未攔截的錯誤](#modifying-unhandled-exception-reports)
+* [整合NLog/Log4net](#using-nlog-or-log4net-targets)
 
 ***
 ***
